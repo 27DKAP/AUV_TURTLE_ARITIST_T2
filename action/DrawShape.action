@@ -1,0 +1,12 @@
+# Goal
+string shape_type
+float64 size
+---
+# Result
+bool success
+string shape_name
+string message
+---
+# Feedback
+int32 side_number
+float64 percent_complete

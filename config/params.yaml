@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    linear_speed: 2.0
+    angular_speed: 1.5
+    pen_r: 255
+    pen_g: 255
+    pen_b: 255
+    pen_width: 3
+    standoff_distance: 1.5
+    follow_kp_linear: 1.5
+    follow_kp_angular: 4.0
+    max_follow_linear_speed: 3.0
+    max_follow_angular_speed: 4.0
+    tf_rate_hz: 30.0
+    control_rate_hz: 30.0
